@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-11-16 ~ 2026-11-22",
+  "as_of": "2026-11-23 ~ 2026-11-29",
   "base": {
-    "CHOYUNSIG": 6,
-    "hun425": 3,
-    "jaehyeon0415": 6,
-    "shiniseong": 5
-  },
-  "counts": {
     "CHOYUNSIG": 7,
     "hun425": 4,
     "jaehyeon0415": 7,
     "shiniseong": 6
+  },
+  "counts": {
+    "CHOYUNSIG": 8,
+    "hun425": 5,
+    "jaehyeon0415": 8,
+    "shiniseong": 7
   }
 }
